@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+build/
+dist/
+.test-wps-exam-*/
+wpsa_logs/
+*.log
